@@ -1,0 +1,54 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  background: var(--surface-alt);
+  color: var(--text-muted);
+}
+
+/* VTO states */
+.vto-ready {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.vto-checking {
+  background: var(--warning-bg);
+  color: var(--warning);
+}
+
+.vto-retake {
+  background: var(--error-bg);
+  color: var(--error);
+}
+
+.vto-unchecked {
+  background: var(--surface-alt);
+  color: var(--text-muted);
+}
+
+/* Inventory states */
+.inventory-in-stock {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.inventory-reserved {
+  background: var(--warning-bg);
+  color: var(--warning);
+}
+
+.inventory-sold {
+  background: var(--surface-alt);
+  color: var(--text-muted);
+}
+
+.inventory-returned {
+  background: var(--surface-alt);
+  color: var(--text-muted);
+}

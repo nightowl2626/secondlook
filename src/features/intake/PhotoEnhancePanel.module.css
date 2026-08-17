@@ -1,0 +1,140 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.enhanceBtn {
+  align-self: flex-start;
+  padding: 0.5rem 1rem;
+  background: var(--surface);
+  color: var(--text);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: border-color 0.15s;
+}
+.enhanceBtn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.enhanceBtn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.status {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin: 0;
+}
+
+.result {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.comparison {
+  display: flex;
+  gap: 1rem;
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex: 1;
+}
+
+.sideLabel {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0;
+}
+
+.sideImg {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: contain;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.fidelityWarning {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  padding: 0.4rem 0.75rem;
+  background: var(--surface);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  margin: 0;
+}
+
+.choiceRow {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.useEnhancedBtn {
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: #fff;
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+.useEnhancedBtn:hover { background: var(--accent-hover); }
+
+.keepOriginalBtn {
+  padding: 0.5rem 1rem;
+  background: transparent;
+  color: var(--text);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.keepOriginalBtn:hover { border-color: var(--text-muted); }
+
+.error {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.errorMsg {
+  font-size: 0.875rem;
+  color: #c0392b;
+  margin: 0;
+}
+
+.rotateBtn {
+  align-self: flex-start;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  background: var(--surface);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.rotateBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.rotationError {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--error, #c0392b);
+}
+
+@media (max-width: 600px) {
+  .comparison {
+    flex-direction: column;
+  }
+}

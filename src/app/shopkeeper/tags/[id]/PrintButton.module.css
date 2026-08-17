@@ -1,0 +1,15 @@
+.btn {
+  padding: 0.75rem 1.5rem;
+  background: var(--accent);
+  color: #fff;
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+
+.btn:hover { background: var(--accent-hover); }
+
+@media print {
+  .btn { display: none !important; }
+}

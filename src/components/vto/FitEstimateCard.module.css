@@ -1,0 +1,90 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  padding: 1rem 1.125rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+}
+
+.heading {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.overall {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0;
+}
+
+.noData {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.dimensions {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.dimension {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.3rem 0.5rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+}
+
+.snug {
+  background: #faeaea;
+  color: var(--error);
+}
+
+.close {
+  background: #fff8e6;
+  color: var(--warning);
+}
+
+.comfortable {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.relaxed {
+  background: var(--surface);
+  color: var(--text-muted);
+}
+
+.dimLabel {
+  font-weight: 600;
+}
+
+.dimRating {
+  font-weight: 500;
+}
+
+.disclaimer {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.attribution {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin: 0;
+  opacity: 0.8;
+}

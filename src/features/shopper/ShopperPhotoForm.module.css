@@ -1,0 +1,98 @@
+.form {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.title {
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.guidance {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 0;
+}
+
+.tips {
+  list-style: disc;
+  padding-left: 1.25rem;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.uploadArea {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed var(--border);
+  border-radius: var(--radius-lg);
+  min-height: 240px;
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+  background: var(--surface);
+  transition: border-color 0.15s;
+}
+
+.uploadArea:hover {
+  border-color: var(--accent);
+}
+
+.uploadPrompt {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  max-height: 360px;
+}
+
+.hiddenInput {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+}
+
+.error {
+  font-size: 0.875rem;
+  color: #c0392b;
+  padding: 0.5rem 0.75rem;
+  background: #fdf0ef;
+  border-radius: var(--radius);
+  border: 1px solid #e8b4b0;
+}
+
+.continueBtn {
+  width: 100%;
+  padding: 0.9rem 1.5rem;
+  background: var(--accent);
+  color: #fff;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+
+.continueBtn:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.continueBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}

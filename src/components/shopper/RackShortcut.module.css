@@ -1,0 +1,35 @@
+.shortcut {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  color: var(--text);
+  background: var(--surface);
+  transition: background 0.15s;
+}
+
+.shortcut:hover {
+  background: var(--surface-alt);
+}
+
+.icon {
+  font-size: 1rem;
+}
+
+.label {
+  font-weight: 500;
+}
+
+.badge {
+  background: var(--accent);
+  color: #fff;
+  border-radius: 999px;
+  padding: 0 0.45rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  min-width: 1.4em;
+  text-align: center;
+}

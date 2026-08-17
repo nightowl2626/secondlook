@@ -1,0 +1,131 @@
+.entry {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100dvh - 60px);
+  padding: 2rem 1.5rem;
+  gap: 2rem;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* ── Brand ─────────────────────────────────────────────────── */
+.brand {
+  text-align: center;
+}
+
+.brandEye {
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 0 0.25rem;
+}
+
+.brandTagline {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* ── Role cards ────────────────────────────────────────────── */
+.roles {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+
+.roleCard {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  text-decoration: none;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.roleCard:hover {
+  border-color: var(--accent);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.roleCardPrimary {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 2px 10px rgba(139, 94, 60, 0.3);
+}
+
+.roleCardPrimary:hover {
+  border-color: var(--accent-hover);
+  background: var(--accent-hover);
+  box-shadow: 0 4px 16px rgba(139, 94, 60, 0.4);
+}
+
+.roleIcon {
+  font-size: 1.75rem;
+  flex-shrink: 0;
+}
+
+.roleText {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.roleName {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.roleCardPrimary .roleName {
+  color: #fff;
+}
+
+.roleDesc {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.roleCardPrimary .roleDesc {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.roleArrow {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.roleCardPrimary .roleArrow {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* ── Mobile disclaimer ─────────────────────────────────────── */
+.disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: var(--warning-bg);
+  border: 1px solid #e8d08a;
+  border-radius: var(--radius);
+  font-size: 0.8rem;
+  color: var(--warning);
+  line-height: 1.5;
+  width: 100%;
+}
+
+.disclaimerIcon {
+  flex-shrink: 0;
+  font-size: 1rem;
+  margin-top: 0.05rem;
+}

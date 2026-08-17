@@ -1,0 +1,34 @@
+.printPage {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 2rem;
+  background: #fff;
+  color: #000;
+}
+
+@media print {
+  .printPage {
+    padding: 0;
+    min-height: unset;
+    display: block;
+  }
+}
+
+.notFound {
+  padding: 2rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+@media print {
+  .printPage {
+    padding: 0;
+  }
+
+  @page {
+    margin: 10mm;
+  }
+}

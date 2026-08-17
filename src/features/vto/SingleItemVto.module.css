@@ -1,0 +1,46 @@
+.noPhoto, .hasPhoto {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.tryBtn {
+  display: block;
+  width: 100%;
+  padding: 0.9rem 1.5rem;
+  background: var(--accent);
+  color: #fff;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  transition: background 0.15s;
+}
+
+.tryBtn:hover {
+  background: var(--accent-hover);
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.rackBtn {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+  background: var(--surface-alt);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: center;
+  transition: background 0.15s;
+}
+
+.rackBtn:hover {
+  background: var(--border);
+}
